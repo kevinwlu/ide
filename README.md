@@ -93,6 +93,7 @@
 * [Program evaluation and review technique](https://en.wikipedia.org/wiki/Program_evaluation_and_review_technique) (PERT)
 * [Critical path method](https://en.wikipedia.org/wiki/Critical_path_method) (CPM)
 * [Jira (software)](https://en.wikipedia.org/wiki/Jira_(software))
+* [Responsibility assignment matrix](https://en.wikipedia.org/wiki/Responsibility_assignment_matrix)
 * [Scrum (project management)](https://en.wikipedia.org/wiki/Scrum_(project_management))
   * [Hirotaka Takeuchi](https://en.wikipedia.org/wiki/Hirotaka_Takeuchi)
   * [Ikujiro Nonaka](https://en.wikipedia.org/wiki/Ikujiro_Nonaka)

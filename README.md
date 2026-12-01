@@ -107,3 +107,8 @@
 ## Product Development
   * [Minimum viable product](https://en.wikipedia.org/wiki/Minimum_viable_product) (MVP)
   * [New product development](https://en.wikipedia.org/wiki/New_product_development) (NPD)
+## United Nations Development Program
+* [Human Development Index](https://en.wikipedia.org/wiki/Human_Development_Index) (HDI)
+* [The 2026 Human Development Report](https://hdr.undp.org/content/human-development-report-2026)
+  * Thriving Together: Advancing Human Development on a Shared Path for People and Nature
+  * Nature Relationship Index (NRI)

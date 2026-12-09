@@ -67,6 +67,7 @@
   * [Quechuan languages](https://en.wikipedia.org/wiki/Quechuan_languages)
   * [Hispanic Africa](https://en.wikipedia.org/wiki/Hispanic_Africa)
   * [Equatorial Guinea](https://en.wikipedia.org/wiki/Equatorial_Guinea)
+* [Usability](https://en.wikipedia.org/wiki/Usability)
 * [Vertically Integrated Projects (VIP) Consortium](https://www.vip-consortium.org/)
   * [Edward J. Coyle](https://www.vip-consortium.org/leadership/edward-j-coyle)
 * [Zenoti](https://www.zenoti.com/) 

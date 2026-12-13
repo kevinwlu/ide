@@ -36,6 +36,7 @@
 * [International Forum Design](https://en.wikipedia.org/wiki/International_Forum_Design)
   * [iF Product Design Award](https://en.wikipedia.org/wiki/IF_Product_Design_Award)
 * [Red Dot](https://en.wikipedia.org/wiki/Red_Dot) Design Award
+  * [Mobility Unlocks Boundless Possibility](https://toyotatimes.jp/en/series/series_mobilityforall/009.html)
 * [Luke Hawkins](https://www.lukehawkins.com.au/) Creative Director
 * [Entrepreneurship](https://en.wikipedia.org/wiki/Entrepreneurship)
 * [IEEE Elevate](https://students.ieee.org/elevate/)

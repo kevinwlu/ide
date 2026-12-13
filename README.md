@@ -33,6 +33,10 @@
 * [Design](https://en.wikipedia.org/wiki/Design)
   * [Design methods](https://en.wikipedia.org/wiki/Design_methods)
   * [Design thinking](https://en.wikipedia.org/wiki/Design_thinking)
+* [International Forum Design](https://en.wikipedia.org/wiki/International_Forum_Design)
+  * [iF Product Design Award](https://en.wikipedia.org/wiki/IF_Product_Design_Award)
+* [Red Dot](https://en.wikipedia.org/wiki/Red_Dot) Design Award
+* [Luke Hawkins](https://www.lukehawkins.com.au/) Creative Director
 * [Entrepreneurship](https://en.wikipedia.org/wiki/Entrepreneurship)
 * [IEEE Elevate](https://students.ieee.org/elevate/)
 * [IEEE Impact Challenge](https://www.ieee.org/impact-challenge)

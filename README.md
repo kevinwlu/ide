@@ -27,6 +27,8 @@
   * [KDDI](https://en.wikipedia.org/wiki/KDDI) 
 * [Aliko Dangote](https://en.wikipedia.org/wiki/Aliko_Dangote)
   * [Dangote Group](https://en.wikipedia.org/wiki/Dangote_Group) founded in 1981
+* [Bill Perkins (businessman)](https://en.wikipedia.org/wiki/Bill_Perkins_(businessman))
+  * [*Die With Zero: Getting All You Can From Your Money and Your Life*](https://diewithzerobook.com/) 2020
 ---
 * [Innovation](https://en.wikipedia.org/wiki/Innovation)
 * [Invention](https://en.wikipedia.org/wiki/Invention)

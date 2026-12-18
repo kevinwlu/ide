@@ -29,6 +29,9 @@
   * [Dangote Group](https://en.wikipedia.org/wiki/Dangote_Group) founded in 1981
 * [Bill Perkins (businessman)](https://en.wikipedia.org/wiki/Bill_Perkins_(businessman))
   * [*Die With Zero: Getting All You Can From Your Money and Your Life*](https://diewithzerobook.com/) 2020
+* [Demis Hassabis](https://en.wikipedia.org/wiki/Demis_Hassabis)
+* [Kevin Kelly (editor)](https://en.wikipedia.org/wiki/Kevin_Kelly_(editor))
+* [Ray Kurzweil](https://en.wikipedia.org/wiki/Ray_Kurzweil)
 ---
 * [Innovation](https://en.wikipedia.org/wiki/Innovation)
 * [Invention](https://en.wikipedia.org/wiki/Invention)
